@@ -1,4 +1,4 @@
-<p align="center">
+ <p align="center">
   <img src="./assets/banner.png" alt="Elmoderador Banner">
 </p>
 
@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=0A84FF&center=true&vCenter=true&width=900&lines=Software+Developer;AI+Developer;Cybersecurity;Building+Open+Source+Projects;Designing+Software+Systems"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=0A84FF&center=true&vCenter=true&width=900&lines=Software+Developer;Systems+Developer;Cybersecurity+Enthusiast;Building+PyOS;Exploring+Artificial+Intelligence"/>
 </p>
 
 <p align="center">
@@ -16,38 +16,41 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Open%20Source-Projects-0A84FF?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Featured%20Project-TimeEconomyPlugin-8A2BE2?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Cybersecurity-Learning-28A745?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Artificial%20Intelligence-Learning-7A3EFF?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Featured%20Project-PyOS-8A2BE2?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Focus-Systems%20%26%20Software-28A745?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Cybersecurity-Research-7A3EFF?style=for-the-badge"/>
 </p>
 
 ---
 
 # 👋 Welcome
 
-I'm a software developer focused on building open-source projects, automation tools, Minecraft systems, artificial intelligence experiments and cybersecurity-related projects.
+I'm a software developer interested in **operating systems, software architecture, cybersecurity and artificial intelligence**.
 
-This profile serves as my personal portfolio, where I share projects, experiments and technical progress while continuously improving my development skills.
+I enjoy exploring how software works under the hood: from low-level system concepts and operating system architecture to application development, automation and experimental AI.
+
+This profile is my development portfolio, where I publish projects, document experiments and share what I'm building.
 
 ---
 
 # 🚀 Current Focus
 
-Currently focused on developing software in the following areas:
+Currently focused on:
 
-- ⛏️ Minecraft Plugin Development
-- 🏗️ Software Architecture
-- 🤖 Artificial Intelligence
-- 🛡️ Cybersecurity
-- 🌍 Open Source Development
+- 🖥️ **Operating Systems** — Developing PyOS and exploring system architecture.
+- 🏗️ **Software Engineering** — Architecture, modularity and maintainable systems.
+- 🛡️ **Cybersecurity** — System security, defensive practices and security research.
+- 🤖 **Artificial Intelligence** — Experimental models and AI-powered applications.
+- 🌐 **Networking** — Network protocols, infrastructure and system communication.
+- 🌍 **Open Source** — Building and documenting public software projects.
 
 ---
 
 # 🛠️ Tech Stack
 
-| Languages | Frameworks & APIs | Tools | Databases |
-|-----------|-------------------|--------|-----------|
-| Python • Java • JavaScript • C++ | Paper API • Spigot API • Node.js | Git • GitHub • Linux • VS Code • Maven | MySQL • MongoDB |
+| Languages | Technologies & Concepts | Tools |
+|-----------|-------------------------|-------|
+| Python • Java • JavaScript • C++ | UEFI • TCP/IP • Operating Systems • Software Architecture | Git • GitHub • Linux • QEMU • VS Code |
 
 ---
 
@@ -61,22 +64,60 @@ Currently focused on developing software in the following areas:
 
 # 📂 Featured Projects
 
-> Projects listed below represent my main development areas. Their status is updated as development progresses.
+> A selection of projects representing my main development interests.
 
 | Project | Description | Status | Priority |
 |---------|-------------|--------|----------|
-| ⛏️ [TimeEconomyPlugin](https://github.com/Elmoderador/TimeEconomyPlugin) | Custom Minecraft server plugin providing gameplay systems, progression mechanics, server management features and integrations. | 🛑 Archived | 🛑 NONE |
-| 🤖 Discord Bot | Modular Discord bot focused on automation, moderation and community management. | 🟢 Active Development | 🔥 Highest |
-| 🛡️ Cybersecurity Tools | Security utilities, automation tools and experimental projects. | ⏸️ On Hold | 💡 Low |
-| 🎮 Game Development | Personal games and experimental game development projects. | ⏸️ On Hold | 💡 Low |
+| 🖥️ [PyOS](https://github.com/Elmoderador/PyOS) | Experimental operating system written in Python, featuring UEFI boot, its own virtual CPU, paging, networking and a desktop environment. | 🟢 Active Development | 🔥 Highest |
+| ⛏️ [TimeEconomyPlugin](https://github.com/Elmoderador/TimeEconomyPlugin) | Minecraft server plugin with custom gameplay systems, progression mechanics and server integrations. | ⚪ Maintenance / Released | ⭐ Medium |
+| 🤖 AI Experiments | Experimental AI models, prototypes and local AI development. | 🟡 Research | ⭐ Medium |
+| 🌐 SpectroDinner | Personal software projects and development ecosystem. | 🟢 Active Development | ⭐ Medium |
 
 ---
 
-# ⭐ Featured Project
+# ⭐ Main Project — PyOS
 
-## ⛏️ [TimeEconomyPlugin](https://github.com/Elmoderador/TimeEconomyPlugin)
+<p align="center">
+  <img src="https://img.shields.io/badge/PyOS-v4.0.0-0A84FF?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Release-Chaos%20Update-8A2BE2?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Language-Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+</p>
 
-A custom Minecraft server plugin developed with Java and Paper API, providing custom gameplay systems, progression mechanics and server management features.
+## 🖥️ [PyOS — An Experimental Operating System](https://github.com/Elmoderador/PyOS)
+
+PyOS is an experimental operating system written in Python, designed to explore operating system architecture and low-level system concepts.
+
+It boots directly through UEFI without relying on an underlying Linux distribution and runs programs using its own virtual CPU.
+
+### Core Concepts
+
+- ⚙️ UEFI boot environment
+- 🧠 Custom virtual CPU
+- 🗂️ Memory paging
+- 🌐 TCP/IP networking
+- 🖥️ Desktop environment
+- 🔐 Security-oriented architecture
+- 📦 Signed A/B update system
+
+### Development Priorities
+
+- System architecture and modularity
+- Security and reliability
+- Performance and resource management
+- Networking capabilities
+- Developer experience
+
+**Latest release:** `v4.0.0 — Chaos Update`
+
+[Explore PyOS on GitHub](https://github.com/Elmoderador/PyOS)
+
+---
+
+# ⛏️ Other Featured Project — TimeEconomyPlugin
+
+## [TimeEconomyPlugin](https://github.com/Elmoderador/TimeEconomyPlugin)
+
+A Minecraft server plugin developed with Java and Paper API, featuring custom gameplay systems and server management functionality.
 
 ### Features
 
@@ -89,12 +130,12 @@ A custom Minecraft server plugin developed with Java and Paper API, providing cu
 
 ### Technologies
 
-- Java 21
-- Paper API 1.21+
+- Java
+- Paper API
 - Maven
 - YAML Data Storage
 
-Status: 🟢 Released & Under Development (v1.12.0 RELEASED)
+A project focused on plugin development, modular systems and gameplay mechanics.
 
 ---
 
@@ -102,17 +143,12 @@ Status: 🟢 Released & Under Development (v1.12.0 RELEASED)
 
 <table width="100%" border="0" cellpadding="0" cellspacing="0">
 <tr>
-
 <td valign="top" width="32%">
 
 <table width="100%">
 <thead>
-<tr>
-<th align="center" width="25%">Emoji</th>
-<th align="left">Status</th>
-</tr>
+<tr><th align="center" width="25%">Emoji</th><th align="left">Status</th></tr>
 </thead>
-
 <tbody>
 <tr><td align="center">📋</td><td>Planning</td></tr>
 <tr><td align="center">🟡</td><td>Research</td></tr>
@@ -121,23 +157,16 @@ Status: 🟢 Released & Under Development (v1.12.0 RELEASED)
 <tr><td align="center">🟣</td><td>Testing</td></tr>
 <tr><td align="center">🚀</td><td>Beta</td></tr>
 </tbody>
-
 </table>
 
 </td>
-
 <td width="2%"></td>
-
 <td valign="top" width="32%">
 
 <table width="100%">
 <thead>
-<tr>
-<th align="center" width="25%">Emoji</th>
-<th align="left">Status</th>
-</tr>
+<tr><th align="center" width="25%">Emoji</th><th align="left">Status</th></tr>
 </thead>
-
 <tbody>
 <tr><td align="center">🟠</td><td>Refactoring</td></tr>
 <tr><td align="center">⚪</td><td>Maintenance</td></tr>
@@ -146,33 +175,24 @@ Status: 🟢 Released & Under Development (v1.12.0 RELEASED)
 <tr><td align="center">🏁</td><td>Completed</td></tr>
 <tr><td align="center">🛑</td><td>Archived</td></tr>
 </tbody>
-
 </table>
 
 </td>
-
 <td width="2%"></td>
-
 <td valign="top" width="32%">
 
 <table width="100%">
 <thead>
-<tr>
-<th align="center" width="25%">Emoji</th>
-<th align="left">Priority</th>
-</tr>
+<tr><th align="center" width="25%">Emoji</th><th align="left">Priority</th></tr>
 </thead>
-
 <tbody>
 <tr><td align="center">🔥</td><td>Highest Priority</td></tr>
 <tr><td align="center">⭐</td><td>Medium Priority</td></tr>
 <tr><td align="center">💡</td><td>Low Priority / Side Project</td></tr>
 </tbody>
-
 </table>
 
 </td>
-
 </tr>
 </table>
 
@@ -180,52 +200,67 @@ Status: 🟢 Released & Under Development (v1.12.0 RELEASED)
 
 # 💻 Primary Technologies
 
-These are the technologies I currently use the most.
+These are the technologies I currently use across my projects.
 
 ### <img src="https://skillicons.dev/icons?i=python" width="22"> Python
 
-Main language for automation, artificial intelligence experiments and general-purpose development.
+My primary language for system development, automation and experimentation.
 
-- Artificial Intelligence
+- Operating System Development
 - Automation
-- Desktop Applications
+- Artificial Intelligence Experiments
 - Scripting
-- General Development
+- General-Purpose Development
 
 ---
 
 ### <img src="https://skillicons.dev/icons?i=java" width="22"> Java
 
-Main language for Minecraft plugin development and backend systems.
+Used for application development and Minecraft plugin systems.
 
+- Object-Oriented Programming
 - Minecraft Plugin Development
 - Paper API
-- Spigot API
-- Object-Oriented Programming
-- Backend Development
-- Software Architecture
+- Backend Concepts
+- Modular Software Design
+
+---
+
+### <img src="https://skillicons.dev/icons?i=javascript" width="22"> JavaScript
+
+Used for web development and application logic.
+
+- Web Development
+- Application Logic
+- Automation
+- JavaScript Ecosystem
 
 ---
 
 # 🧩 Working Knowledge
 
-| | |
+| Technology | Area |
 |---|---|
-| <img src="https://skillicons.dev/icons?i=cpp" width="20"> C++ | <img src="https://skillicons.dev/icons?i=linux" width="20"> Linux |
-| <img src="https://skillicons.dev/icons?i=javascript" width="20"> JavaScript | <img src="https://skillicons.dev/icons?i=mysql" width="20"> MySQL |
-| <img src="https://skillicons.dev/icons?i=git" width="20"> Git | <img src="https://skillicons.dev/icons?i=mongodb" width="20"> MongoDB |
-| <img src="https://skillicons.dev/icons?i=github" width="20"> GitHub | <img src="https://skillicons.dev/icons?i=nodejs" width="20"> Node.js |
+| <img src="https://skillicons.dev/icons?i=cpp" width="20"> C++ | Programming |
+| <img src="https://skillicons.dev/icons?i=linux" width="20"> Linux | Operating Systems |
+| <img src="https://skillicons.dev/icons?i=git" width="20"> Git | Version Control |
+| <img src="https://skillicons.dev/icons?i=github" width="20"> GitHub | Collaboration & Repositories |
+| <img src="https://skillicons.dev/icons?i=nodejs" width="20"> Node.js | Runtime Environment |
+| <img src="https://skillicons.dev/icons?i=mysql" width="20"> MySQL | Databases |
+| <img src="https://skillicons.dev/icons?i=mongodb" width="20"> MongoDB | Databases |
+| <img src="https://skillicons.dev/icons?i=vscode" width="20"> VS Code | Development Environment |
 
 ---
 
 # 🎯 Goals
 
-- 🚀 Build high-quality open-source software.
-- 📚 Publish polished and well-documented projects.
-- 🏗️ Design scalable software architectures.
-- 🤖 Develop practical automation tools.
-- 🛡️ Expand cybersecurity knowledge.
-- 🌍 Contribute to the open-source community.
+- 🖥️ Build and improve experimental system software.
+- 🏗️ Design reliable and maintainable software architectures.
+- 🛡️ Develop strong cybersecurity and defensive security skills.
+- 🤖 Explore practical artificial intelligence applications.
+- 🌐 Understand networking and infrastructure at a deeper level.
+- 📚 Publish well-documented open-source projects.
+- 🚀 Keep learning through real engineering challenges.
 
 ⭐ **If you find any of my projects useful, consider giving them a star!**
 
@@ -233,22 +268,24 @@ Main language for Minecraft plugin development and backend systems.
 
 # 📚 Currently Learning
 
+- Operating System Architecture
+- Cybersecurity & Defensive Security
 - Artificial Intelligence & Machine Learning
-- Cybersecurity
 - Advanced Software Architecture
-- Backend Engineering
-- Scalable System Design
+- Networking & Infrastructure
+- System Programming
 
 ---
 
 # 💭 Development Principles
 
-- ✅ Write clean and maintainable code.
-- ✅ Learn continuously.
-- ✅ Prioritize quality over quantity.
-- ✅ Document projects properly.
+- ✅ Understand the system, not just the code.
+- ✅ Prefer maintainable architecture over unnecessary complexity.
+- ✅ Prioritize security and reliability.
+- ✅ Document technical decisions.
+- ✅ Learn through experimentation.
 - ✅ Build software that solves real problems.
-- ✅ Keep improving every day.
+- ✅ Be honest about what is implemented and what is experimental.
 
 ---
 
@@ -262,7 +299,7 @@ Unless otherwise specified, each repository includes its own license.
 
 <p align="center">
 
-> *"Code with purpose. Learn continuously. Build what matters."*
+> *"Understand how it works. Build how it should work."*
 
 </p>
 
@@ -283,6 +320,7 @@ Unless otherwise specified, each repository includes its own license.
 > ☕ Coffee: Online
 > 🧠 Brain: Booting...
 > 🐛 Debugging: Active
+> 🖥️ PyOS: Running...
 > 😴 Sleep: Optional
 > ```
 
@@ -291,5 +329,5 @@ Unless otherwise specified, each repository includes its own license.
 <p align="center">
   <b>Thanks for visiting my profile.</b>
   <br><br>
-  <sub>Open Source • Software Development • Cybersecurity • Artificial Intelligence</sub>
+  <sub>Operating Systems • Software Engineering • Cybersecurity • Artificial Intelligence • Open Source</sub>
 </p>
