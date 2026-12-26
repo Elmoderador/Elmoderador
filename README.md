@@ -107,7 +107,7 @@ It boots directly through UEFI without relying on an underlying Linux distributi
 - Networking capabilities
 - Developer experience
 
-**Latest release:** `v5.0.0 — Chaos Update`
+**Latest release:** `v5.0.0 — Fun Update`
 
 [Explore PyOS on GitHub](https://github.com/Elmoderador/PyOS)
 
