@@ -78,8 +78,8 @@ Currently focused on:
 # ⭐ Main Project — PyOS
 
 <p align="center">
-  <img src="https://img.shields.io/badge/PyOS-v4.0.0-0A84FF?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Release-Chaos%20Update-8A2BE2?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/PyOS-v5.0.0-0A84FF?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Release-Fun%20Update-8A2BE2?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Language-Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
 </p>
 
@@ -107,7 +107,7 @@ It boots directly through UEFI without relying on an underlying Linux distributi
 - Networking capabilities
 - Developer experience
 
-**Latest release:** `v4.0.0 — Chaos Update`
+**Latest release:** `v5.0.0 — Chaos Update`
 
 [Explore PyOS on GitHub](https://github.com/Elmoderador/PyOS)
 
